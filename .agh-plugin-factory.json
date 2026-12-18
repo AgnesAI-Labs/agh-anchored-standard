@@ -1,0 +1,10 @@
+{
+  "managedBy": "agh-plugin-factory",
+  "packageName": "agh-anchored-standard",
+  "version": "0.1.0",
+  "canonicalId": "npm:dsh-anchored-standard@0.1.0",
+  "originRepo": "xiaobright/dsh-anchored-standard",
+  "sourceDigest": "sha256:513749d46653dec6d8f271bb776ec52ba72b14ff6d4054fbcfd74d0a3de8bdd3",
+  "candidateDigest": "sha256:7f3b54f9ae00aa92ba711dcc0b1d305b7234f523983f12e5386122d9d4c43db1",
+  "updatedAt": "2026-12-18T03:47:31.215Z"
+}
